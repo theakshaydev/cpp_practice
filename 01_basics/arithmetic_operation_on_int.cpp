@@ -6,4 +6,7 @@ int main(){
     cout<<x-y<<endl;
     cout<<x*y<<endl;
     cout<<x/y<<endl;
+    /*modulus operator*/
+    int value = x % y;
+    cout<<value<<endl;
 }
