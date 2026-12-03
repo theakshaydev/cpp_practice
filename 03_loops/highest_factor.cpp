@@ -5,10 +5,15 @@ int main(){
     int n;
     cout<<"Enter a number: ";
     cin>>n;
-    //using extra variable
-    int f=1;//for storing highest factor
+    /*int f=1;//for storing highest factor
     for(int i=1;i<=n/2;i++){
         if(n%i ==0) f=i;
     }
-    cout<<f; 
+    cout<<f;*/
+    for(int i=n/2;i>=1;i--){
+        if(n%i ==0){
+            cout<<i<<endl;
+            break;
+        }
+    } 
 }
