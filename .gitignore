@@ -74,3 +74,4 @@
 /store_address
 /access_value
 /dereference_operator
+/swap_pointer
